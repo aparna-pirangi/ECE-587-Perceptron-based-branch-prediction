@@ -1,0 +1,36 @@
+# ECE 587 – Branch Prediction Project
+The implementation is based on “Dynamic Branch Prediction with Perceptrons” by Daniel A. Jiménez and Calvin Lin.
+
+## Modified Source Files
+- ss3/bpred.c
+- ss3/bpred.h
+- ss3/sim-bpred.c
+- ss3/sim-outorder.c
+
+## Running all Experiments
+    ./run_all_experiments.sh
+
+Individual experiments can also be executed using:
+    ./run_compare_predictors.sh
+    ./run_comparable_storage.sh
+    ./run_history_length.sh
+    ./run_storage_budget.sh
+
+## Experiments
+1. Predictor comparison: 50 simulations.
+2. Comparable storage-budget comparison: 35 simulations.
+3. History-length sensitivity: 60 simulations.
+4. Storage-budget sensitivity: 80 simulations.
+Total: 225 simulations.
+
+## Benchmarks
+gcc, li, perl, go, and ijpeg from SPEC95.
+
+Each simulation uses 1,000,000 fast-forward instructions and approximately 1,000,000 measured instructions.
+
+## Results
+Simulation logs are available in the following directories:
+- results/exp_compare_predictors/
+- results/exp_storage4/
+- results/exp_history/
+- results/exp_budgets/
